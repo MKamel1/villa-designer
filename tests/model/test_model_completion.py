@@ -118,6 +118,10 @@ class Completed(unittest.TestCase):
         self.assertTrue(st["storey-L1"].params["context"])
         self.assertFalse(st["storey-GF"].params["context"])
         for c in (e for e in self.els if e.kind == "column"):
+            if c.id == "column-lift":       # structural drawing only: says so instead of claiming a Revit record
+                self.assertIsNone(c.params["existing_id"])
+                self.assertIn("unconfirmed on site", c.params["existing_source"])
+                continue
             self.assertIsInstance(c.params["existing_id"], int, c.id)
 
     def test_net_areas_from_walls_within_tolerance_of_frozen_revit(self):

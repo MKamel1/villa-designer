@@ -37,9 +37,9 @@
   }
  },
  "counts": {
-  "beam": 24,
+  "beam": 23,
   "ceiling": 31,
-  "column": 9,
+  "column": 10,
   "context": 58,
   "door": 19,
   "fixture": 7,
@@ -2801,7 +2801,7 @@
    "size": [
     5329.0,
     1245.0,
-    2700.0
+    2350.0
    ],
    "host": "",
    "room": "bar-alcove",
@@ -2830,7 +2830,7 @@
     ],
     "area_m2": 6.6346,
     "gross_area_m2": 6.6346,
-    "clear_height_mm": 2700.0,
+    "clear_height_mm": 2350.0,
     "clear_rect_mm": [
      [
       17468.0,
@@ -8996,113 +8996,13 @@
    "kind": "beam",
    "level": "B",
    "placement": [
-    11610.5,
+    10349.5,
     -28546.0,
     2400
    ],
    "rotation_deg": 0.0,
    "size": [
-    15987,
-    250,
-    600
-   ],
-   "host": "",
-   "room": "",
-   "product_id": "",
-   "finish_codes": [],
-   "params": {
-    "note": "perimeter beam 250x600 ASSUMED section",
-    "z0_scene_mm": -600,
-    "z1_scene_mm": 0
-   }
-  },
-  {
-   "id": "beam-0-e2",
-   "kind": "beam",
-   "level": "B",
-   "placement": [
-    19729.0,
-    -29991.0,
-    2400
-   ],
-   "rotation_deg": 0.0,
-   "size": [
-    250,
-    2640,
-    600
-   ],
-   "host": "",
-   "room": "",
-   "product_id": "",
-   "finish_codes": [],
-   "params": {
-    "note": "perimeter beam 250x600 ASSUMED section",
-    "z0_scene_mm": -600,
-    "z1_scene_mm": 0
-   }
-  },
-  {
-   "id": "beam-0-e3",
-   "kind": "beam",
-   "level": "B",
-   "placement": [
-    20964.0,
-    -31186.0,
-    2400
-   ],
-   "rotation_deg": 0.0,
-   "size": [
-    2720,
-    250,
-    600
-   ],
-   "host": "",
-   "room": "",
-   "product_id": "",
-   "finish_codes": [],
-   "params": {
-    "note": "perimeter beam 250x600 ASSUMED section",
-    "z0_scene_mm": -600,
-    "z1_scene_mm": 0
-   }
-  },
-  {
-   "id": "beam-0-e4",
-   "kind": "beam",
-   "level": "B",
-   "placement": [
-    22199.0,
-    -29991.0,
-    2400
-   ],
-   "rotation_deg": 0.0,
-   "size": [
-    250,
-    2640,
-    600
-   ],
-   "host": "",
-   "room": "",
-   "product_id": "",
-   "finish_codes": [],
-   "params": {
-    "note": "perimeter beam 250x600 ASSUMED section",
-    "z0_scene_mm": -600,
-    "z1_scene_mm": 0
-   }
-  },
-  {
-   "id": "beam-0-e5",
-   "kind": "beam",
-   "level": "B",
-   "placement": [
-    22460.5,
-    -28546.0,
-    2400
-   ],
-   "rotation_deg": 0.0,
-   "size": [
-    273,
+    13465,
     250,
     600
    ],
@@ -9162,6 +9062,81 @@
    "finish_codes": [],
    "params": {
     "note": "perimeter beam 250x600 ASSUMED section",
+    "z0_scene_mm": -600,
+    "z1_scene_mm": 0
+   }
+  },
+  {
+   "id": "beam-0-party",
+   "kind": "beam",
+   "level": "B",
+   "placement": [
+    19809.5,
+    -28500.0,
+    2300
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    4855,
+    120,
+    700
+   ],
+   "host": "",
+   "room": "",
+   "product_id": "",
+   "finish_codes": [],
+   "params": {
+    "note": "120x700, structural drawing 2018, to be confirmed on site",
+    "z0_scene_mm": -700,
+    "z1_scene_mm": 0
+   }
+  },
+  {
+   "id": "beam-0-core-rear",
+   "kind": "beam",
+   "level": "B",
+   "placement": [
+    22040.0,
+    -29820.0,
+    2400
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    120,
+    2520,
+    600
+   ],
+   "host": "",
+   "room": "",
+   "product_id": "",
+   "finish_codes": [],
+   "params": {
+    "note": "120x600, structural drawing 2018, to be confirmed on site",
+    "z0_scene_mm": -600,
+    "z1_scene_mm": 0
+   }
+  },
+  {
+   "id": "beam-0-core-lift",
+   "kind": "beam",
+   "level": "B",
+   "placement": [
+    17322.0,
+    -29970.0,
+    2400
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    120,
+    1860,
+    600
+   ],
+   "host": "",
+   "room": "",
+   "product_id": "",
+   "finish_codes": [],
+   "params": {
+    "note": "120x600, structural drawing 2018, to be confirmed on site",
     "z0_scene_mm": -600,
     "z1_scene_mm": 0
    }
@@ -9564,6 +9539,37 @@
     "note": "perimeter beam 250x600 ASSUMED section",
     "z0_scene_mm": 5400,
     "z1_scene_mm": 6000
+   }
+  },
+  {
+   "id": "column-lift",
+   "kind": "column",
+   "level": "B",
+   "placement": [
+    17232.0,
+    -28740.0,
+    0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    300,
+    600,
+    9000
+   ],
+   "host": "",
+   "room": "",
+   "product_id": "",
+   "finish_codes": [],
+   "params": {
+    "note": "300x600 lift-corner column, structural drawing 2018, to be confirmed on site",
+    "z0_scene_mm": -3000,
+    "z1_scene_mm": 6000,
+    "x0_mm": 17082,
+    "y0_mm": -29040,
+    "x1_mm": 17382,
+    "y1_mm": -28440,
+    "existing_id": null,
+    "existing_source": "client structural.dwg, sheet 3 (January 2018), unconfirmed on site"
    }
   },
   {
@@ -28322,7 +28328,7 @@
    "placement": [
     19932.5,
     -29193.5,
-    2700.0
+    2350.0
    ],
    "rotation_deg": 0.0,
    "size": [
@@ -28362,11 +28368,11 @@
      ]
     ],
     "area_m2": 5.1508,
-    "height_mm": 2700.0,
-    "height_min_mm": 2700.0,
-    "height_max_mm": 2700.0,
+    "height_mm": 2350.0,
+    "height_min_mm": 2350.0,
+    "height_max_mm": 2350.0,
     "zones": [],
-    "basis": "flat false ceiling at villa_lighting CEILING",
+    "basis": "flat false ceiling at villa_lighting ROOM_CEILING",
     "sampled_points": 81,
     "unsampled_points": 0,
     "layers": [

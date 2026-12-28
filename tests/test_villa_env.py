@@ -99,13 +99,33 @@ class Core(unittest.TestCase):
 class Structure(unittest.TestCase):
     def test_beams_sit_inside_the_footprint(self):
         beams = [e for e in V.spec()["elements"] if e["category"] == "StructuralFraming"]
-        self.assertEqual(len(beams), 8 * 3)
+        self.assertEqual(len(beams), 7 + 8 * 2)        # GF slab: 4 perimeter + 3 from the structural drawing
         fp = V.footprint()
         for b in beams:
+            if "ASSUMED" not in b["note"]:
+                continue
             cx = sum(p[0] for p in b["pts"]) / 4
             cy = sum(p[1] for p in b["pts"]) / 4
             self.assertTrue(inside((cx, cy), fp), b["id"])
             self.assertEqual(b["z1"] - b["z0"], V.BEAM_D)
+
+    def test_south_end_beams_follow_the_structural_drawing_not_the_bathroom(self):
+        """Client 2026-12-27: a beam stopped in mid-air and two stubs hung in the library alcove."""
+        beams = {e["id"]: e for e in V.spec()["elements"] if e["id"].startswith("beam-0-")}
+        box = lambda e: (min(p[0] for p in e["pts"]), min(p[1] for p in e["pts"]),  # noqa: E731
+                         max(p[0] for p in e["pts"]), max(p[1] for p in e["pts"]))
+        party = box(beams["beam-0-party"])
+        self.assertEqual((party[0], party[2]), (V.LIFT_COLUMN[2], V.COLUMNS[4][0]))      # column to column, no gap
+        self.assertEqual(box(beams["beam-0-e1"])[2], V.LIFT_COLUMN[0])
+        # the alcove's own beams: only the ones near its two ends cross it, never the middle (old e2: 19604..19854)
+        crossing = [n for n, e in beams.items() if box(e)[1] < -29000 and 17600 < box(e)[2] and box(e)[0] < 22597]
+        self.assertEqual(crossing, ["beam-0-core-rear"])
+
+    def test_alcove_ceiling_hides_the_rear_beam_and_stays_above_the_party_beam(self):
+        from archpipe.concept import villa_lighting as VL
+        soffit = {n: (V.GF - d - V.B) / 1000 for n, _, d in V.SOUTH_BEAMS_GF}
+        self.assertLess(VL.ROOM_CEILING["bar-alcove"], soffit["core-rear"])
+        self.assertGreater(VL.ROOM_CEILING["bar-alcove"], soffit["party"])
 
     def test_columns_are_ours_only(self):
         for x0, y0, x1, y1 in V.COLUMNS:

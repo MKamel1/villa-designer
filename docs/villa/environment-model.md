@@ -61,7 +61,8 @@ and lift.
 
 - The apartment's floor-to-floor height is 3.0 m.
 - The neighbours are 12 m tall measured from their basement level, with windows like ours on every storey.
-- Beams are 250 × 600.
+- Beams are 250 × 600. Superseded 2026-12-27 for the south end under the GF slab: `villa_env.SOUTH_BEAMS_GF`, from the
+  client's 2018 structural drawing, to be confirmed on site.
 - The street is 10 m wide (context only), and there is no fence between the two yards.
 
 ## Rebuild

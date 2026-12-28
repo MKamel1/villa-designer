@@ -731,7 +731,7 @@ class _B:
 
     def grid(self):
         """IfcGrid from the kept structural columns (existing structure): axes through clustered column centres."""
-        cols = [e for e in self.els if e.kind == "column"]
+        cols = [e for e in self.els if e.kind == "column" and e.id != "column-lift"]
         if not cols:
             return
 

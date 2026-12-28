@@ -682,8 +682,8 @@ def _build(lay=None, views=None, *, collect_part_failures=False, bed_replacement
             # the kept beams and columns are context solids: inside a room they are plastered and painted
             mat = ("paint-exterior-grey-green" if boundary else
                    "plaster-warm-white" if inside in FINISH and source is not None and
-                   source.startswith("beam-0-") else
-                   "paint-exterior-grey-green" if source is not None and source.startswith("beam-0-") else
+                   source.startswith(("beam-0-", "column-")) else
+                   "paint-exterior-grey-green" if source is not None and source.startswith(("beam-0-", "column-")) else
                    "paving" if source == "entrance-steps" else "render-exterior")
             room = inside if inside in FINISH else None
         elif f.material == "ground":
@@ -818,7 +818,7 @@ def _build(lay=None, views=None, *, collect_part_failures=False, bed_replacement
                  label=rid, kind="finish-layer", surface=True, occupied_side=(0,0,1))
         if rid in UNDER_SOFFIT or rid in ("stair-b",):
             continue
-        zc = z + VL.CEILING
+        zc = z + VL.ROOM_CEILING.get(rid, VL.CEILING)
         if rid in one_side:
             # L6d (LV open item): ONE cove side. A lowered band at 2.70 on the named side (the bedroom's ceiling carried into the lobby), a
             # 30 mm upstand on its room-side edge, the strip in the coffer above the band; the field is the 2.80 slab soffit. The strip is
@@ -845,8 +845,10 @@ def _build(lay=None, views=None, *, collect_part_failures=False, bed_replacement
             mesh("ceiling-" + rid, "ceiling-white", ring + lip, "shell", room=rid,
                  label="detail: cove ceiling (band at 2.70, field 2.80)", kind="finish-layer", surface=True, occupied_side=(0,0,-1))
         else:
+            if rid == "bar-alcove":                      # up to the party beam's face: no slot between ceiling and beam
+                y1 = E.SOUTH_BEAMS_GF[0][1][1] / 1000
             mesh("ceiling-" + rid, "ceiling-white", [quad_down(x0, y0, x1, y1, zc)], "shell", room=rid,
-                 label="detail: false ceiling 2.70", kind="finish-layer", surface=True, occupied_side=(0,0,-1))
+                 label="detail: false ceiling %.2f" % (zc - z), kind="finish-layer", surface=True, occupied_side=(0,0,-1))
     notes.append("False ceilings at 2.70 m (plenum for the flush fittings; the daylight study assumed 2.80 m).")
 
     # ---- feature panels and the guard (details added here)

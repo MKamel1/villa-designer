@@ -119,7 +119,7 @@ def render_site(els, spec, sheet, out_stem, *, page=1, pages=1, formats=("pdf", 
     for w in geo_gf["walls"]:
         poly(plans._wall_poly(w.params), fc="#222222", ec="k", lw=standard.lw("cut", scale), zorder=6)
     for c in geo_b["columns"]:
-        keep = bool(c.params.get("existing_id"))
+        keep = bool(c.params.get("existing_source"))
         ax.add_patch(Rectangle(sh.p(c.placement[0] - c.size[0] / 2, c.placement[1] - c.size[1] / 2), c.size[0] / scale, c.size[1] / scale,
                                fc="#d9c3f0" if keep else "#444", ec="#6a1b9a", lw=0.3, hatch="xxxx", zorder=7))
     # structural grid (same lines and letters/numbers as the plans), drawn over the villa only

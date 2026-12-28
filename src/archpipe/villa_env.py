@@ -75,6 +75,16 @@ FENCE_H, FENCE_T = 4000, 250                  # BRIEF: 4.00 m from basement leve
 NEIGHBOUR_H = 12000                           # BRIEF 12 m; measured from their basement level (ASSUMED datum)
 STREET_WIDTH = 10000                          # ASSUMED
 BEAM_W, BEAM_D = 250, 600                     # ASSUMED section; perimeter only (client)
+# STRUCT: client's structural set, January 2018, sheet 3 (basement ceiling = our GF slab), read 2026-12-27. The GF
+# bathrooms are staggered but the basement and its structure mirror the twin, so these beams do NOT follow BUMP. The
+# drawing is 292 mm longer than the CAD; its rear bay (4.23 m) is slid onto the CAD rear face. UNCONFIRMED on site.
+# (id, (x0, y0, x1, y1), depth). The other storeys and the cross-beams near the stair are not corrected here.
+SOUTH_BEAMS_GF = [
+    ("party", (17382, -28560, 22237, -28440), 700),       # continuous, lift-corner column to rear column
+    ("core-rear", (21980, -31080, 22100, -28560), 600),   # crosses the alcove, about 300 mm inside its rear wall
+    ("core-lift", (17262, -30900, 17382, -29040), 600),   # over the alcove's lift-end wall
+]
+LIFT_COLUMN = (17082, -29040, 17382, -28440)  # STRUCT 300 x 600; not in the CAD, so kept out of COLUMNS
 WINDOW_SILL, WINDOW_H = 900, 1500             # ASSUMED, neighbour windows only
 
 ASSUMPTIONS = [   # confirmed by the client 2026-09-25 unless marked OPEN
@@ -83,6 +93,8 @@ ASSUMPTIONS = [   # confirmed by the client 2026-09-25 unless marked OPEN
     "window positions (sill 0.9, height 1.5) on every storey.",
     "Neighbour plots mirror ours, set back from the shared fence as we are (PDF offsets).",
     "Perimeter beams 250 x 600 mm under the GF, apartment and roof slabs.",
+    "OPEN: the south-end beams under the GF slab and the lift-corner column follow the 2018 structural drawing; their "
+    "position and the beam soffits are to be confirmed on site.",
     "The street-side strip (CAD, 1.83 m deep x 5.08 m, in front of the living room, beside the shared entrance) is "
     "part of our GF with no use yet; the old plan asked whether to open it to the villa or to the stair, or close "
     "it. The apartment repeats it. The old PDF draws it about 1.0-1.3 m deep; the CAD governs building geometry.",
@@ -157,6 +169,10 @@ def perimeter_beams(level_z):
     n = len(pts)
     for i in range(n):
         (x0, y0), (x1, y1) = pts[i], pts[(i + 1) % n]
+        if level_z == GF and i in (2, 3, 4, 5):    # the bathroom outline: replaced by SOUTH_BEAMS_GF
+            continue
+        if level_z == GF and i == 1:               # the party beam stops at the lift-corner column
+            x1 = LIFT_COLUMN[0]
         # inward normal of a counter-clockwise polygon is to the left of the edge direction
         dx, dy = (x1 - x0), (y1 - y0)
         length = (dx * dx + dy * dy) ** 0.5
@@ -164,6 +180,10 @@ def perimeter_beams(level_z):
         quad = [(x0, y0), (x1, y1), (x1 + nx, y1 + ny), (x0 + nx, y0 + ny)]
         out.append(_prism("beam-%d-e%d" % (level_z, i), "StructuralFraming", [(round(x), round(y)) for x, y in quad],
                           level_z - BEAM_D, level_z, "perimeter beam %dx%d ASSUMED section" % (BEAM_W, BEAM_D)))
+    if level_z == GF:
+        for name, b, depth in SOUTH_BEAMS_GF:
+            out.append(_box("beam-0-%s" % name, "StructuralFraming", b, level_z - depth, level_z,
+                            "120x%d, structural drawing 2018, to be confirmed on site" % depth))
     return out
 
 
@@ -242,6 +262,8 @@ def spec():
                          "street at +-0.00, width ASSUMED"))
     for z in (GF, APT, ROOF):
         elements += perimeter_beams(z)
+    elements.append(_box("column-lift", "StructuralColumns", LIFT_COLUMN, B, ROOF,
+                         "300x600 lift-corner column, structural drawing 2018, to be confirmed on site"))
     return {
         "units": "mm", "origin": "Revit project internal = CAD", "levels": [{"name": n, "z": z} for n, z in LEVELS],
         "site": {"latitude": LATITUDE, "longitude": LONGITUDE, "time_zone": TIME_ZONE,

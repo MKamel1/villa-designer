@@ -175,7 +175,7 @@ def level_sheet(elements: list[DesignElement], level: str) -> _Sheet:
 
 
 def _grid(sh: _Sheet, elements):
-    cols = [e for e in elements if e.kind == "column"]
+    cols = [e for e in elements if e.kind == "column" and e.id != "column-lift"]
     if not cols:
         return
     xs, ys = grid_axes(cols)

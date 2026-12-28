@@ -360,14 +360,15 @@ def columns_beams() -> list[DesignElement]:
             params=dict(note="kept existing column, basement FFL (-3.0 m) to +6.0 m (three storeys), villa_daylight.scene",
                         x0_mm=x0, y0_mm=y0, x1_mm=x1, y1_mm=y1)))
     for e in E.spec()["elements"]:
-        if not e["id"].startswith("beam-"):
+        if not e["id"].startswith(("beam-", "column-")):
             continue
         xs = [q[0] for q in e["pts"]]; ys = [q[1] for q in e["pts"]]
         out.append(DesignElement(
-            id=e["id"], kind="beam", level="B",
+            id=e["id"], kind=e["id"].split("-")[0], level="B",
             placement=((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, e["z0"] - LEVELS["B"]["ffl_scene_mm"]),
             size=(max(xs) - min(xs), max(ys) - min(ys), e["z1"] - e["z0"]),
-            params=dict(note=e.get("note", ""), z0_scene_mm=e["z0"], z1_scene_mm=e["z1"])))
+            params=dict(note=e.get("note", ""), z0_scene_mm=e["z0"], z1_scene_mm=e["z1"],
+                        **(dict(x0_mm=min(xs), y0_mm=min(ys), x1_mm=max(xs), y1_mm=max(ys)) if e["id"].startswith("column-") else {}))))
     return out
 
 
@@ -379,7 +380,7 @@ def context(sp=None) -> list[DesignElement]:
     guarded = any(g["id"] == "guard-entrance-steps-patio-edge" for g in (sp or {}).get("guards", []))
     out = []
     for e in E.spec()["elements"]:
-        if e["id"].startswith("beam-") or e.get("kind") != "box":
+        if e["id"].startswith(("beam-", "column-")) or e.get("kind") != "box":
             continue
         xs = [q[0] for q in e["pts"]]; ys = [q[1] for q in e["pts"]]
         out.append(DesignElement(

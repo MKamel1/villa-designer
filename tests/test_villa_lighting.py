@@ -160,7 +160,7 @@ class Photometry(unittest.TestCase):
         self.assertEqual(VL.beam_clashes(FX), [])
 
     def test_the_beam_guard_catches_the_real_position(self):
-        bad = VL.Fixture("x", "ADJ", "bar-alcove", "B", 22.147, -29.241, -0.3)
+        bad = VL.Fixture("x", "ADJ", "bar-alcove", "B", 22.04, -29.241, -0.3)      # over the rear cross-beam (beam-0-core-rear)
         self.assertTrue(VL.beam_clashes([bad]))
 
     def test_recessed_fittings_sit_in_their_room_clear_of_columns(self):

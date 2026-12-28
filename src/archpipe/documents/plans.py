@@ -77,7 +77,7 @@ def _cluster(vals: list[float], tol: float = 250.0) -> list[float]:
 
 def grid_lines(els: list[DesignElement]) -> dict[str, list[float]]:
     """Structural grid derived from the column centres (ST1 grid): x lines lettered, y lines numbered."""
-    cols = [e for e in els if e.kind == "column"]
+    cols = [e for e in els if e.kind == "column" and e.id != "column-lift"]    # unconfirmed on site: drawn, but sets no axis
     return {"x": _cluster([c.placement[0] for c in cols]), "y": _cluster([c.placement[1] for c in cols])}
 
 
@@ -235,7 +235,7 @@ def _draw_stairs_columns(sh: _Sheet, geo: dict, *, existing_distinct: bool = Fal
     for c in geo["columns"]:
         x, y = c.placement[0], c.placement[1]
         w, d = c.size[0], c.size[1]
-        keep = existing_distinct and c.params.get("existing_id")
+        keep = existing_distinct and c.params.get("existing_source")
         sh.ax.add_patch(Rectangle(sh.p(x - w / 2, y - d / 2), w / sh.scale, d / sh.scale,
                                   fc="#d9c3f0" if keep else "#444444", ec="#6a1b9a" if keep else "k",
                                   lw=standard.lw("cut", sh.scale), hatch="xxxx" if keep else None, zorder=3))

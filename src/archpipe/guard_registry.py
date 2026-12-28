@@ -1735,7 +1735,7 @@ register_guard(
     fn=check_lighting_beam_clashes,
     name="villa_lighting_beam_clashes",
     lesson_ids=("l0650-scene-lux-measurement", "l0650"),
-    real_case=case([villa_lighting.Fixture("x", "ADJ", "bar-alcove", "B", 22.147, -29.241, -0.3)]),
+    real_case=case([villa_lighting.Fixture("x", "ADJ", "bar-alcove", "B", 22.04, -29.241, -0.3)]),
     clean_case=case([villa_lighting.Fixture("ok", "DL", "living", "B", 20.0, -25.0, -0.3)]),
     expected_real=ValueError,
     expected_clean=None,

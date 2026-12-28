@@ -1,0 +1,1820 @@
+{
+ "layout": {
+  "changed": false,
+  "receipt_component": true
+ },
+ "specification": {
+  "changed": false,
+  "receipt_component": true
+ },
+ "furniture": {
+  "changed": false,
+  "receipt_component": true
+ },
+ "architecture": {
+  "changed": true,
+  "receipt_component": true,
+  "faces_removed": 178,
+  "faces_added": 178,
+  "removed_sample": [
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "kitchen-island"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e4",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e3",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e5",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e2",
+    "room": null
+   }
+  ],
+  "added_sample": [
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "hall-b"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": "corridor"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-e1",
+    "room": "dining-side"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "parents-dressing"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "column-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "villa-shell",
+    "room": "bar-alcove"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-lift",
+    "room": null
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-party",
+    "room": "living"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "parents-ensuite"
+   },
+   {
+    "part_kind": "finish-layer",
+    "host": "beam-0-core-rear",
+    "room": "living"
+   }
+  ]
+ },
+ "meshes": {
+  "changed": false,
+  "receipt_component": true
+ },
+ "models": {
+  "changed": false,
+  "receipt_component": true
+ },
+ "props": {
+  "changed": false,
+  "receipt_component": true
+ },
+ "materials": {
+  "changed": false,
+  "receipt_component": true
+ }
+}

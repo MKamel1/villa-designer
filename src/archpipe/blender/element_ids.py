@@ -69,7 +69,7 @@ def _plan(sp, env, columns):
     from ..model import spec_source as SS
     walls = SS.walls(sp)
     plan = [("site-ground", None)]
-    plan += [(e["id"] if e["id"].startswith("beam-") else "ctx-" + e["id"], None)
+    plan += [(e["id"] if e["id"].startswith(("beam-", "column-")) else "ctx-" + e["id"], None)
              for e in env["elements"] if e.get("kind") == "box"]
     plan += [("column-%02d" % i, None) for i in range(len(columns))]
     plan += [(MODEL_SLABS.get(sl["id"], "env-" + sl["id"]), None) for sl in env["slabs"]]

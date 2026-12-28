@@ -28,8 +28,8 @@ class SpecDerived(unittest.TestCase):
         self.assertEqual(self.kinds["door"], len(self.sp["doors"]))
         self.assertEqual(self.kinds["window"], len(self.sp["windows"]))
         self.assertEqual(self.kinds["stair"], 1)
-        self.assertEqual(self.kinds["column"], 9)
-        self.assertEqual(self.kinds["beam"], 24)
+        self.assertEqual(self.kinds["column"], 10)   # + the lift-corner column (2018 structural drawing)
+        self.assertEqual(self.kinds["beam"], 23)
 
     def test_rooms_on_both_levels(self):
         levels = Counter(e.level for e in self.els if e.kind == "room")

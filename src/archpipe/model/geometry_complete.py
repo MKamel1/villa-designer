@@ -221,7 +221,7 @@ def room_surfaces(els, lay, sp, finish, recs) -> list[DesignElement]:
         elif rid == "stair-gf":
             kind, why = "slab-soffit", "slab soffit over the double-height stair void (villa_lighting COVE_FIELD)"
         else:
-            kind, why = "flat", "flat false ceiling at villa_lighting CEILING"
+            kind, why = "flat", "flat false ceiling at villa_lighting " + ("ROOM_CEILING" if rid in VL.ROOM_CEILING else "CEILING")
         zones = []
         if kind == "cove":
             b = VL.COVE_BAND if rid != VL.LOBBY_COVE_ROOM else 0.0
@@ -319,6 +319,9 @@ def guard_edges(els, sp) -> None:
 def link_existing(els) -> None:
     for c in (e for e in els if e.kind == "column"):
         p = c.params
+        if c.id == "column-lift":             # known only from the 2018 structural drawing, never in the Revit inventory
+            p.update(existing_id=None, existing_source="client structural.dwg, sheet 3 (January 2018), unconfirmed on site")
+            continue
         m = geometry_existing.match_column(p["x0_mm"], p["y0_mm"], p["x1_mm"], p["y1_mm"])
         if m is None:
             raise geometry_existing.ExistingDataError(f"{c.id}: kept column has no record in knowledge/existing/omar-inventory.json")

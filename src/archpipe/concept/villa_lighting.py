@@ -40,6 +40,7 @@ from . import villa_r11 as R
 LEVEL_Z = {"B": -3.0, "GF": 0.0}
 VL_DESK_Z = 0.75 + 0.45          # desk lamp head 450 mm over a 750 mm desk
 CEILING = 2.70                 # false ceiling above FFL
+ROOM_CEILING = {"bar-alcove": 2.35}     # client 2026-12-27: conceals the rear cross-beam (soffit 2.40)
 COVE_FIELD = 2.80              # the raised field inside a cove (slab soffit)
 COVE_BAND = 0.40
 # L6d (LV open item): the entry lobby has ONE cove side, on the bedroom side (y1): a 0.30 m lowered band at 2.70 (the bedroom's ceiling carried into
@@ -245,7 +246,7 @@ def ceiling_z(level, x=None, room=None, y=None, lay=None, spec=None):
     if room == LOBBY_COVE_ROOM and y is not None and lay is not None:
         if y < F.clear_rect(lay, room)[3] - LOBBY_COVE_DEPTH:
             return base + COVE_FIELD              # lobby field: the slab soffit above the cove band (bedroom side)
-    return base + CEILING
+    return base + ROOM_CEILING.get(room, CEILING)
 
 
 def _grid(rect, nx, ny, margin=None, mx=None, my=None):

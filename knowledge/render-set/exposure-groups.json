@@ -1,7 +1,7 @@
 {
   "schema": "exposure-groups/1",
   "rule_sha256": "7bc36bbd65772659bbce5dcee3efe0c5fca50c22da1ca2aa45ea17acc09cadec",
-  "transport_sha256": "27e59c8cb42207d364220b8d4423fb5b1492f7515a956d019da1ddf0d614e54e",
+  "transport_sha256": "ee482f63f79ab51f1eb77df119ca2531920c5f68964e84130caa0906e352c207",
   "runtime": {
     "blender": "4.5.14 LTS",
     "render_device": {
@@ -27,11 +27,11 @@
   },
   "measurements": {
     "v33-basement-north-south": {
-      "lamp_luminance_sum": 95700.17047545686,
-      "daylight_luminance_sum": 2132466.9871401484,
+      "lamp_luminance_sum": 97873.1107871524,
+      "daylight_luminance_sum": 2232643.7402467257,
       "sky_luminance_sum": null,
-      "metered_pixels": 13398,
-      "lamp_fraction": 0.04295017550562366,
+      "metered_pixels": 13395,
+      "lamp_fraction": 0.041996311137477225,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -494,11 +494,11 @@
       "group": "day"
     },
     "v34-basement-south-north": {
-      "lamp_luminance_sum": 67311.3403439371,
-      "daylight_luminance_sum": 2490781.230761634,
+      "lamp_luminance_sum": 68114.21944334758,
+      "daylight_luminance_sum": 2521057.5923938854,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.02631309793251387,
+      "lamp_fraction": 0.026307338559743886,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -961,11 +961,11 @@
       "group": "day"
     },
     "v02-garden-living": {
-      "lamp_luminance_sum": 73624.62446772204,
-      "daylight_luminance_sum": 2231344.74840121,
+      "lamp_luminance_sum": 76741.61269619009,
+      "daylight_luminance_sum": 2333768.9244850483,
       "sky_luminance_sum": null,
       "metered_pixels": 13404,
-      "lamp_fraction": 0.03194169316709119,
+      "lamp_fraction": 0.031836248592353754,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -1452,11 +1452,11 @@
       "group": "day"
     },
     "v10-living-evening": {
-      "lamp_luminance_sum": 78528.12327756386,
-      "daylight_luminance_sum": 39.55994578187896,
+      "lamp_luminance_sum": 86461.32234462856,
+      "daylight_luminance_sum": 41.36176268674618,
       "sky_luminance_sum": null,
-      "metered_pixels": 13407,
-      "lamp_fraction": 0.9994964857794086,
+      "metered_pixels": 13408,
+      "lamp_fraction": 0.9995218441703446,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -2167,11 +2167,11 @@
       "group": "evening"
     },
     "v03-street-lounge": {
-      "lamp_luminance_sum": 236783.09372487836,
-      "daylight_luminance_sum": 132142.90329868643,
+      "lamp_luminance_sum": 236812.78040701785,
+      "daylight_luminance_sum": 132441.11540464874,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.6418173173894115,
+      "lamp_fraction": 0.6413277776974391,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -2658,11 +2658,11 @@
       "group": "lamp-dominant"
     },
     "v21-lounge-evening": {
-      "lamp_luminance_sum": 144860.00168810628,
-      "daylight_luminance_sum": 16.544491893431292,
+      "lamp_luminance_sum": 145133.2291424478,
+      "daylight_luminance_sum": 16.491337881525027,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.999885802827789,
+      "lamp_fraction": 0.9998863839501245,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -3373,11 +3373,11 @@
       "group": "evening"
     },
     "v09-dining-evening": {
-      "lamp_luminance_sum": 331510.1433945878,
-      "daylight_luminance_sum": 44.811064778155114,
+      "lamp_luminance_sum": 332710.5261292408,
+      "daylight_luminance_sum": 44.758212257544145,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9998648457392193,
+      "lamp_fraction": 0.9998654921067712,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -4088,11 +4088,11 @@
       "group": "evening"
     },
     "n01-dining-day": {
-      "lamp_luminance_sum": 137110.65000305886,
-      "daylight_luminance_sum": 1598235.718193351,
+      "lamp_luminance_sum": 138695.9025682461,
+      "daylight_luminance_sum": 1629074.3906718644,
       "sky_luminance_sum": null,
-      "metered_pixels": 13406,
-      "lamp_fraction": 0.07901053790521456,
+      "metered_pixels": 13405,
+      "lamp_fraction": 0.07845810233298647,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -4579,11 +4579,11 @@
       "group": "day"
     },
     "n02-kitchen-island-day": {
-      "lamp_luminance_sum": 668073.5080098895,
-      "daylight_luminance_sum": 413722.52442255995,
+      "lamp_luminance_sum": 668224.5277763405,
+      "daylight_luminance_sum": 415048.2508485909,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.6175595842292997,
+      "lamp_fraction": 0.6168571212733337,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -5070,11 +5070,11 @@
       "group": "lamp-dominant"
     },
     "n03-kitchen-run-evening": {
-      "lamp_luminance_sum": 610624.6814003085,
-      "daylight_luminance_sum": 119.74269876337121,
+      "lamp_luminance_sum": 611285.1552633046,
+      "daylight_luminance_sum": 119.66876750919705,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9998039397593519,
+      "lamp_fraction": 0.9998042724512374,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -5785,11 +5785,11 @@
       "group": "evening"
     },
     "n04-library-nook-evening": {
-      "lamp_luminance_sum": 59335.18930421912,
-      "daylight_luminance_sum": 21.83150399370031,
+      "lamp_luminance_sum": 71411.6841167998,
+      "daylight_luminance_sum": 24.240534615948278,
       "sky_luminance_sum": null,
-      "metered_pixels": 13401,
-      "lamp_fraction": 0.9996322001391506,
+      "metered_pixels": 13395,
+      "lamp_fraction": 0.999660667448007,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -6500,7 +6500,7 @@
       "group": "evening"
     },
     "v08-cinema": {
-      "lamp_luminance_sum": 62141.170128922044,
+      "lamp_luminance_sum": 62141.17012345959,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
       "metered_pixels": 13402,
@@ -7213,11 +7213,11 @@
       "group": "evening"
     },
     "v29-under-stair-store": {
-      "lamp_luminance_sum": 64947.04442869664,
-      "daylight_luminance_sum": 9.133801252224572,
+      "lamp_luminance_sum": 65037.995087249445,
+      "daylight_luminance_sum": 9.160765639604927,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9998593851808847,
+      "lamp_fraction": 0.9998591673145506,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -7798,11 +7798,11 @@
       "group": "evening"
     },
     "v30-under-ramp-store": {
-      "lamp_luminance_sum": 9545.471545706701,
+      "lamp_luminance_sum": 9545.471545350187,
       "daylight_luminance_sum": 0.050581206430541356,
       "sky_luminance_sum": null,
       "metered_pixels": 12819,
-      "lamp_fraction": 0.9999947010539855,
+      "lamp_fraction": 0.9999947010539852,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -8029,7 +8029,7 @@
       "group": "lamp-low-key"
     },
     "n05-pantry-evening": {
-      "lamp_luminance_sum": 730071.9524848139,
+      "lamp_luminance_sum": 730071.95547074,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
@@ -8514,11 +8514,11 @@
       "group": "evening"
     },
     "n07-family-corner-day": {
-      "lamp_luminance_sum": 328464.4751659363,
-      "daylight_luminance_sum": 186824.96655999293,
+      "lamp_luminance_sum": 327740.11803128844,
+      "daylight_luminance_sum": 188623.064261724,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.6374368433899313,
+      "lamp_fraction": 0.6347085331992376,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -9005,11 +9005,11 @@
       "group": "lamp-dominant"
     },
     "n06-stair-foot-hall-evening": {
-      "lamp_luminance_sum": 191445.99913708537,
-      "daylight_luminance_sum": 29.362181453817104,
+      "lamp_luminance_sum": 191643.765261013,
+      "daylight_luminance_sum": 29.426990852952486,
       "sky_luminance_sum": null,
       "metered_pixels": 13408,
-      "lamp_fraction": 0.9998466529518387,
+      "lamp_fraction": 0.999846473100869,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -9590,11 +9590,11 @@
       "group": "evening"
     },
     "n08-guest-wc-evening": {
-      "lamp_luminance_sum": 74205.50262031639,
-      "daylight_luminance_sum": 3.9424111443647623,
+      "lamp_luminance_sum": 74090.4140363533,
+      "daylight_luminance_sum": 4.016850425611738,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9999468745367561,
+      "lamp_fraction": 0.9999457874177918,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -10217,11 +10217,11 @@
       "group": "evening"
     },
     "n09-dirty-kitchen-day": {
-      "lamp_luminance_sum": 399377.0608496343,
-      "daylight_luminance_sum": 722698.736786766,
+      "lamp_luminance_sum": 399557.2953984322,
+      "daylight_luminance_sum": 722879.8885378252,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.3559269896836767,
+      "lamp_fraction": 0.3559729676784503,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -10708,11 +10708,11 @@
       "group": "day"
     },
     "v11-stair-void": {
-      "lamp_luminance_sum": 310279.1071856607,
-      "daylight_luminance_sum": 61.01660382567796,
+      "lamp_luminance_sum": 310073.1887856093,
+      "daylight_luminance_sum": 61.166342617916335,
       "sky_luminance_sum": null,
-      "metered_pixels": 13408,
-      "lamp_fraction": 0.999803387963243,
+      "metered_pixels": 13407,
+      "lamp_fraction": 0.9998027746955263,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -11398,11 +11398,11 @@
       "group": "evening"
     },
     "n10-gf-hall-east-day": {
-      "lamp_luminance_sum": 169840.7440382184,
-      "daylight_luminance_sum": 21.35647375418821,
+      "lamp_luminance_sum": 169733.54346662707,
+      "daylight_luminance_sum": 21.29085556173868,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9998742716963359,
+      "lamp_fraction": 0.9998745787968469,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -11983,11 +11983,11 @@
       "group": "evening"
     },
     "n18-stair-gallery-day": {
-      "lamp_luminance_sum": 247538.16342342526,
-      "daylight_luminance_sum": 1438609.8353914958,
+      "lamp_luminance_sum": 247697.99139845412,
+      "daylight_luminance_sum": 1439100.3418555863,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.14680690164647647,
+      "lamp_fraction": 0.14684505344549065,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -12471,11 +12471,11 @@
       "group": "day"
     },
     "n19-entry-lobby-evening": {
-      "lamp_luminance_sum": 171945.76067760336,
-      "daylight_luminance_sum": 128.33849358087093,
+      "lamp_luminance_sum": 172579.65001168803,
+      "daylight_luminance_sum": 128.50785636327922,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9992541672791022,
+      "lamp_fraction": 0.9992559248043079,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -13056,11 +13056,11 @@
       "group": "evening"
     },
     "n20-dining-side-day": {
-      "lamp_luminance_sum": 153294.7932459899,
-      "daylight_luminance_sum": 1523167.8184815915,
+      "lamp_luminance_sum": 154253.80930644186,
+      "daylight_luminance_sum": 1555457.3429687386,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.09143943454129336,
+      "lamp_fraction": 0.0902221460631933,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -13547,11 +13547,11 @@
       "group": "day"
     },
     "n11-study-desks-day": {
-      "lamp_luminance_sum": 0.32807792582867673,
-      "daylight_luminance_sum": 2754837.9965736615,
+      "lamp_luminance_sum": 0.32814876320045616,
+      "daylight_luminance_sum": 2754797.9257911844,
       "sky_luminance_sum": null,
-      "metered_pixels": 13112,
-      "lamp_fraction": 1.1909153538807753e-07,
+      "metered_pixels": 13114,
+      "lamp_fraction": 1.1911898184599675e-07,
       "solar_fraction": null,
       "lamp_population": [],
       "view_input": {
@@ -13636,11 +13636,11 @@
       "group": "day"
     },
     "n12-study-sofa-evening": {
-      "lamp_luminance_sum": 123166.34132118204,
-      "daylight_luminance_sum": 873.5666571007032,
+      "lamp_luminance_sum": 123264.22507168223,
+      "daylight_luminance_sum": 873.5098375554146,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9929573741923958,
+      "lamp_fraction": 0.9929633818581105,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -14351,11 +14351,11 @@
       "group": "evening"
     },
     "v06-kids-room": {
-      "lamp_luminance_sum": 0.016242960095805625,
-      "daylight_luminance_sum": 1329554.4586392578,
+      "lamp_luminance_sum": 0.016242960087787518,
+      "daylight_luminance_sum": 1329577.1292018404,
       "sky_luminance_sum": null,
       "metered_pixels": 12826,
-      "lamp_fraction": 1.2216844366038142e-08,
+      "lamp_fraction": 1.2216636051121015e-08,
       "solar_fraction": null,
       "lamp_population": [],
       "view_input": {
@@ -14440,11 +14440,11 @@
       "group": "day"
     },
     "v13-kids-b": {
-      "lamp_luminance_sum": 107923.37023647167,
-      "daylight_luminance_sum": 87.32948454238155,
+      "lamp_luminance_sum": 107900.30787455414,
+      "daylight_luminance_sum": 87.39300376691666,
       "sky_luminance_sum": null,
-      "metered_pixels": 13408,
-      "lamp_fraction": 0.9991914737635442,
+      "metered_pixels": 13409,
+      "lamp_fraction": 0.9991907133585018,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -15154,11 +15154,11 @@
       "group": "evening"
     },
     "n13-parents-day": {
-      "lamp_luminance_sum": 3.256020179444556,
-      "daylight_luminance_sum": 18206259.023164667,
+      "lamp_luminance_sum": 3.255965646315763,
+      "daylight_luminance_sum": 18206322.627816707,
       "sky_luminance_sum": null,
       "metered_pixels": 13376,
-      "lamp_fraction": 1.7884067193556536e-07,
+      "lamp_fraction": 1.788370518631702e-07,
       "solar_fraction": null,
       "lamp_population": [],
       "view_input": {
@@ -15245,11 +15245,11 @@
       "group": "day"
     },
     "n17-parents-headboard": {
-      "lamp_luminance_sum": 55732.71261949526,
-      "daylight_luminance_sum": 144.60210718532963,
+      "lamp_luminance_sum": 55740.32352810916,
+      "daylight_luminance_sum": 144.64713776963043,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9974121500309626,
+      "lamp_fraction": 0.9974116987797231,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -15961,11 +15961,11 @@
       "group": "evening"
     },
     "n18-parents-tray-open": {
-      "lamp_luminance_sum": 64974.5491730759,
-      "daylight_luminance_sum": 120.52676223004677,
+      "lamp_luminance_sum": 64786.913183736724,
+      "daylight_luminance_sum": 120.40785417867704,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9981484503935469,
+      "lamp_fraction": 0.9981449264543156,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -16677,11 +16677,11 @@
       "group": "evening"
     },
     "v05-parents-bedroom": {
-      "lamp_luminance_sum": 68677.59945503622,
-      "daylight_luminance_sum": 141.21138307211376,
+      "lamp_luminance_sum": 68696.65316343028,
+      "daylight_luminance_sum": 141.23098225451838,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.9979480699920213,
+      "lamp_fraction": 0.9979483538169821,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -17395,10 +17395,10 @@
       "group": "evening"
     },
     "v31-dressing-hers": {
-      "lamp_luminance_sum": 87236.92365710407,
+      "lamp_luminance_sum": 87216.26345769281,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
-      "metered_pixels": 13294,
+      "metered_pixels": 13292,
       "lamp_fraction": 1.0,
       "solar_fraction": null,
       "lamp_population": [
@@ -18110,11 +18110,11 @@
       "group": "evening"
     },
     "n14-dressing-his-evening": {
-      "lamp_luminance_sum": 141089.86624018964,
-      "daylight_luminance_sum": 9.3495155502473,
+      "lamp_luminance_sum": 140971.82942964643,
+      "daylight_luminance_sum": 9.291457668080598,
       "sky_luminance_sum": null,
-      "metered_pixels": 13403,
-      "lamp_fraction": 0.9999337380048487,
+      "metered_pixels": 13402,
+      "lamp_fraction": 0.9999340943127022,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -18826,7 +18826,7 @@
       "group": "evening"
     },
     "n15-ensuite-bath-evening": {
-      "lamp_luminance_sum": 79179.70714810769,
+      "lamp_luminance_sum": 79158.9240942802,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
@@ -19541,7 +19541,7 @@
       "group": "evening"
     },
     "n16-ensuite-basin-day": {
-      "lamp_luminance_sum": 45720.71591922895,
+      "lamp_luminance_sum": 46122.11158439661,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
@@ -20161,11 +20161,11 @@
       "group": "lamp-low-key"
     },
     "n17-family-bath-basin-day": {
-      "lamp_luminance_sum": 242546.09167923842,
-      "daylight_luminance_sum": 306088.95130636543,
+      "lamp_luminance_sum": 242443.31557846649,
+      "daylight_luminance_sum": 305908.1690049199,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.4420900465258884,
+      "lamp_fraction": 0.44213122859084514,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -20781,11 +20781,11 @@
       "group": "day"
     },
     "n21-family-bath-wc-day": {
-      "lamp_luminance_sum": 44015.41532675929,
-      "daylight_luminance_sum": 47810.45715807812,
+      "lamp_luminance_sum": 43428.83225899675,
+      "daylight_luminance_sum": 48016.684094503646,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.47933566146106876,
+      "lamp_fraction": 0.4749148344366515,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -21400,7 +21400,7 @@
       "group": "day"
     },
     "n22-suite-vestibule-evening": {
-      "lamp_luminance_sum": 114807.55938840639,
+      "lamp_luminance_sum": 115189.4201548846,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
@@ -22116,11 +22116,11 @@
       "group": "evening"
     },
     "n23-dressing-door-evening": {
-      "lamp_luminance_sum": 61800.95794209218,
-      "daylight_luminance_sum": 27.241559589248673,
+      "lamp_luminance_sum": 61791.45590577304,
+      "daylight_luminance_sum": 27.239106732708116,
       "sky_luminance_sum": null,
-      "metered_pixels": 13408,
-      "lamp_fraction": 0.9995593991122367,
+      "metered_pixels": 13407,
+      "lamp_fraction": 0.9995593710490459,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -22832,12 +22832,12 @@
       "group": "evening"
     },
     "v36-north-garden": {
-      "lamp_luminance_sum": 1.1644231032711803,
-      "daylight_luminance_sum": 1414143.1941161326,
-      "sky_luminance_sum": 704406.5587867812,
+      "lamp_luminance_sum": 1.1644323718834784,
+      "daylight_luminance_sum": 1414220.6100311235,
+      "sky_luminance_sum": 704408.2482876935,
       "metered_pixels": 13365,
-      "lamp_fraction": 8.234117657365551e-07,
-      "solar_fraction": 0.5018845604054623,
+      "lamp_fraction": 8.233732452077552e-07,
+      "solar_fraction": 0.501910633113888,
       "lamp_population": [],
       "view_input": {
         "id": "v36-north-garden",
@@ -22913,12 +22913,12 @@
       "group": "exterior-shade"
     },
     "v37-north-garden-lounge": {
-      "lamp_luminance_sum": 0.7138252019318646,
-      "daylight_luminance_sum": 515365.58585549396,
-      "sky_luminance_sum": 303028.5229360846,
+      "lamp_luminance_sum": 0.7137327259614881,
+      "daylight_luminance_sum": 515668.27281470323,
+      "sky_luminance_sum": 303108.2697657502,
       "metered_pixels": 13337,
-      "lamp_fraction": 1.385083196891468e-06,
-      "solar_fraction": 0.4120124989854244,
+      "lamp_fraction": 1.384090850101651e-06,
+      "solar_fraction": 0.4122029883450536,
       "lamp_population": [],
       "view_input": {
         "id": "v37-north-garden-lounge",
@@ -22978,11 +22978,11 @@
       "group": "exterior-shade"
     },
     "v07-terrace-dusk": {
-      "lamp_luminance_sum": 5784.702610323819,
-      "daylight_luminance_sum": 10831.153035123798,
+      "lamp_luminance_sum": 5783.768607418409,
+      "daylight_luminance_sum": 10831.534650951782,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.3481435283116883,
+      "lamp_fraction": 0.3480988891674158,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -23805,11 +23805,11 @@
       "group": "exterior-dusk"
     },
     "v42-north-garden-evening": {
-      "lamp_luminance_sum": 3361.1293281257613,
-      "daylight_luminance_sum": 2456.6531936470833,
+      "lamp_luminance_sum": 3361.0138539407035,
+      "daylight_luminance_sum": 2456.6725394610567,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
-      "lamp_fraction": 0.5777337526019328,
+      "lamp_fraction": 0.5777234499530022,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -23973,11 +23973,11 @@
       "group": "exterior-dusk-dim"
     },
     "gi-living-view-out": {
-      "lamp_luminance_sum": 0.012902327121595962,
-      "daylight_luminance_sum": 6435553.483971437,
+      "lamp_luminance_sum": 0.013001460220570494,
+      "daylight_luminance_sum": 6464171.430924795,
       "sky_luminance_sum": null,
-      "metered_pixels": 13392,
-      "lamp_fraction": 2.0048511954509584e-09,
+      "metered_pixels": 13397,
+      "lamp_fraction": 2.01131116854685e-09,
       "solar_fraction": null,
       "lamp_population": [],
       "view_input": {
@@ -24062,12 +24062,12 @@
       "group": "day"
     },
     "gi-firepit-opening": {
-      "lamp_luminance_sum": 0.09499612213994768,
-      "daylight_luminance_sum": 55356713.8890614,
-      "sky_luminance_sum": 7505983.380992388,
+      "lamp_luminance_sum": 0.09532929368645832,
+      "daylight_luminance_sum": 55364969.38374444,
+      "sky_luminance_sum": 7509056.15009898,
       "metered_pixels": 13409,
-      "lamp_fraction": 1.7160722756648114e-09,
-      "solar_fraction": 0.8644069914259201,
+      "lamp_fraction": 1.7218341233347898e-09,
+      "solar_fraction": 0.8643717095181183,
       "lamp_population": [],
       "view_input": {
         "id": "gi-firepit-opening",
@@ -24151,12 +24151,12 @@
       "group": "exterior-day"
     },
     "gi-east-yard-pond": {
-      "lamp_luminance_sum": 0.018783405059241733,
-      "daylight_luminance_sum": 14470873.247437363,
-      "sky_luminance_sum": 532528.41644255,
+      "lamp_luminance_sum": 0.01877558398750439,
+      "daylight_luminance_sum": 14470815.125559365,
+      "sky_luminance_sum": 532542.6716839754,
       "metered_pixels": 13409,
-      "lamp_fraction": 1.298014619690414e-09,
-      "solar_fraction": 0.9631999805860468,
+      "lamp_fraction": 1.2974793610610579e-09,
+      "solar_fraction": 0.9631988476762888,
       "lamp_population": [],
       "view_input": {
         "id": "gi-east-yard-pond",
@@ -24240,12 +24240,12 @@
       "group": "exterior-day"
     },
     "gi-east-yard-bench": {
-      "lamp_luminance_sum": 0.07694811788250552,
-      "daylight_luminance_sum": 20341201.80427584,
-      "sky_luminance_sum": 3298855.8322927905,
+      "lamp_luminance_sum": 0.07695209614574569,
+      "daylight_luminance_sum": 20341823.868695308,
+      "sky_luminance_sum": 3298859.6984628537,
       "metered_pixels": 13409,
-      "lamp_fraction": 3.7828697798596085e-09,
-      "solar_fraction": 0.8378239464887787,
+      "lamp_fraction": 3.782949668198822e-09,
+      "solar_fraction": 0.8378287158635969,
       "lamp_population": [],
       "view_input": {
         "id": "gi-east-yard-bench",
@@ -24329,12 +24329,12 @@
       "group": "exterior-day"
     },
     "gi-beds-mass": {
-      "lamp_luminance_sum": 0.02818237445726718,
-      "daylight_luminance_sum": 5941255.059947494,
-      "sky_luminance_sum": 1508468.5329331,
+      "lamp_luminance_sum": 0.028189991334495297,
+      "daylight_luminance_sum": 5941518.315146787,
+      "sky_luminance_sum": 1508590.3923103209,
       "metered_pixels": 13400,
-      "lamp_fraction": 4.743505208785465e-09,
-      "solar_fraction": 0.7461027143738833,
+      "lamp_fraction": 4.7445770096981125e-09,
+      "solar_fraction": 0.746093454182502,
       "lamp_population": [],
       "view_input": {
         "id": "gi-beds-mass",
@@ -24418,12 +24418,12 @@
       "group": "exterior-day"
     },
     "gi-beds-wall": {
-      "lamp_luminance_sum": 0.04607194089495637,
-      "daylight_luminance_sum": 12158875.282406865,
-      "sky_luminance_sum": 1639256.1857653898,
+      "lamp_luminance_sum": 0.04626455899423792,
+      "daylight_luminance_sum": 12159875.165217657,
+      "sky_luminance_sum": 1639409.754036358,
       "metered_pixels": 13409,
-      "lamp_fraction": 3.789161386254663e-09,
-      "solar_fraction": 0.8651802779705051,
+      "lamp_fraction": 3.804690277623215e-09,
+      "solar_fraction": 0.8651787348339104,
       "lamp_population": [],
       "view_input": {
         "id": "gi-beds-wall",
@@ -24507,11 +24507,11 @@
       "group": "exterior-day"
     },
     "n41-island-waterfall-end": {
-      "lamp_luminance_sum": 361564.30583569634,
-      "daylight_luminance_sum": 733876.2597948249,
+      "lamp_luminance_sum": 361707.82039732684,
+      "daylight_luminance_sum": 739330.1762703696,
       "sky_luminance_sum": null,
       "metered_pixels": 13408,
-      "lamp_fraction": 0.330062914575,
+      "lamp_fraction": 0.3285152932887326,
       "solar_fraction": null,
       "lamp_population": [
         {
@@ -24998,7 +24998,7 @@
       "group": "day"
     },
     "n42-ensuite-feature-wall": {
-      "lamp_luminance_sum": 77822.33128907102,
+      "lamp_luminance_sum": 78112.57153376371,
       "daylight_luminance_sum": 0.0,
       "sky_luminance_sum": null,
       "metered_pixels": 13409,
@@ -25712,15 +25712,15 @@
       "group": "evening"
     }
   },
-  "measurement_sha256": "e37edbee49f4e39cb1791440d5aa731bda7c611cb252d64121a6ab199c923237",
+  "measurement_sha256": "d3062c03419c606db77ec5305b1d5dcc10cc89ccefaac8ba988be135a54d9c6d",
   "white_balance_k": {
-    "exterior-day": 5500,
-    "exterior-dusk-dim": 4300,
-    "lamp-dominant": 2700,
     "day": 5500,
     "exterior-dusk": 4300,
+    "lamp-dominant": 2700,
     "exterior-shade": 5500,
+    "lamp-low-key": 2700,
+    "exterior-dusk-dim": 4300,
     "evening": 3000,
-    "lamp-low-key": 2700
+    "exterior-day": 5500
   }
 }
